@@ -4,13 +4,8 @@
 
 ## 🚀 About Me
 
-- 🔭 I'm currently working on **awesome open source projects**
-- 🌱 I'm currently learning **Go, Rust, and System Design**
-- 🤝 I'm looking to collaborate on **innovative developer tools**
-- 💬 Ask me about **Python, JavaScript, Cloud Architecture**
-- 📫 How to reach me: **uloow@example.com**
-- 😄 Pronouns: **He/Him**
-- ⚡ Fun fact: **I love automating everything!**
+Is ' N othing
+  
 
 ---
 
